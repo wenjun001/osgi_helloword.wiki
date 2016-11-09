@@ -125,10 +125,10 @@ start and stop our hello world bundle
 
 karaf@root()> start 52
 
-((*((*Starting the bundle*))*))
+Starting the bundle
 
 karaf@root()> stop 52
 
-((*((*Stopping the bundle*))*))
+Stopping the bundle
 
 That it enjoy it!.
