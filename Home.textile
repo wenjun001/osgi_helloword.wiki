@@ -65,7 +65,7 @@ package: com.helloworld.osgi
 
 Install bundle to your local repository
 
-helloworld_osgi$ **mvn install **
+helloworld_osgi$ mvn install
 
 [INFO] Scanning for projects...
  .....................................
